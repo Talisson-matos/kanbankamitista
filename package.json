@@ -2,7 +2,7 @@
   "name": "kanban",
   "private": true,
   "type": "module",
-  "scripts": { "start": "tsx server/index.ts", "check": "tsc" },
+  "scripts": { "build": "vite build", "start": "tsx server/index.ts", "check": "tsc" },
   "dependencies": {
     "dotenv": "^16.4.0", "express": "^5.1.0", "mongodb": "^6.12.0",
     "multer": "^2.0.2", "tsx": "^4.19.0", "vite": "^6.3.0"

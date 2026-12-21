@@ -4,5 +4,5 @@
     "lib": ["ES2022", "DOM", "DOM.Iterable"], "types": ["node", "vite/client"],
     "strict": true, "noEmit": true, "skipLibCheck": true
   },
-  "include": ["src", "server"]
+  "include": ["src", "server", "api"]
 }
