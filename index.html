@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meu Kanban</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Meu Kanban</h1>
+    <button class="primary" id="new">Nova tarefa</button>
+  </header>
+  <main id="board"></main>
+  <dialog id="modal">
+    <form id="form">
+      <h2 id="heading"></h2>
+      <label>Título <input name="title" required maxlength="120"></label>
+      <label>Descrição <textarea name="description" rows="5"></textarea></label>
+      <label>Coluna
+        <select name="status">
+          <option value="todo">A Fazer</option>
+          <option value="doing">Fazendo</option>
+          <option value="done">Feito</option>
+        </select>
+      </label>
+      <label>Anexo (até 20 MB) <input type="file" name="file"></label>
+      <label class="check" id="current"><input type="checkbox" name="removeFile" value="1"> <span></span></label>
+      <footer>
+        <button type="button" id="cancel">Cancelar</button>
+        <button class="primary" id="save">Salvar</button>
+      </footer>
+    </form>
+  </dialog>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
